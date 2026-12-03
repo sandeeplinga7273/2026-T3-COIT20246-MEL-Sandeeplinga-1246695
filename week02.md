@@ -32,4 +32,26 @@ Fig 2: Computer Information
 
 # Task 3. Deploy Linux Web Server in VirtualBox 
 
+1. Boot manager is the software that starts the operating system by loading the Linux Karnel. A common Boot manager is GRUB(Grand Unified Bootloader). we have to give the command: ls -la /boot/grub
+
+<img width="720" height="400" alt="VirtualBox_COIT20246 OpenWRT T2" src="https://github.com/user-attachments/assets/6ca823c5-fe97-4303-afdb-69d77384322a" />
+
+Fig 3: Bootfiles
+
+2. VirtualBox allows users to use multiple operating systems in one Physical Computer. It creates virtual computers called virtual machines, contains hardware such as Processor, Memory, and Storage. Openwrt is Linux-based operating systems designed mainly for routers and networking devices. It provides features such as Network Management, Firewall configuration, routing, and wireless networking.
+
+Linux Karnel: To find Linux karnel version: command: Uname -r, Output: 5.10.161.
+
+<img width="720" height="400" alt="VirtualBox_COIT20246 OpenWRT T2 f2" src="https://github.com/user-attachments/assets/1ef50213-2d4a-4f66-91c0-182e92113d92" />
+
+Fig 4: Linux Karnel
+
+<img width="720" height="400" alt="VirtualBox_COIT20246 OpenWRT T2 2023_04_12_2026_00_08_23" src="https://github.com/user-attachments/assets/eea3c2c7-9c34-4d14-9b0c-1e29f439385e" />
+
+Fig 5: Grub
+
+
+
+
+
             
