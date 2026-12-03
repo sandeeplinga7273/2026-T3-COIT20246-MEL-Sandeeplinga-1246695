@@ -22,3 +22,6 @@ Fig 5: week 02 task 3B(Linux karnel)
 
 Fig 6: week 02 task 3C(Grub)
 
+<img width="960" height="600" alt="OpenWRT" src="https://github.com/user-attachments/assets/12d4d935-8c44-4f1a-aa0b-7f202625db96" />
+
+Fig 7: week 02 task 4 OpenWRT
