@@ -72,7 +72,7 @@ I found Address of CSIRO website in windows powershell by giving the commands ns
 
 <img width="960" height="600" alt="Screenshot 2026-12-04 030724" src="https://github.com/user-attachments/assets/2fe02b3c-abdf-4160-9f51-c480fb13a00b" />
 
-Fig 4: My Interner Connection
+Fig 4: My Internet Connection
 
 The results of my internet speed tests may change at different times of the day because internet performance depends on several factors. During peak hours, especially in the evening, more people use the internet, which can cause network congestion and reduce download and upload speeds. The number of devices connected to my home network can also affect performance because they share the available bandwidth. 
 
