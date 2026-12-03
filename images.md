@@ -25,3 +25,7 @@ Fig 6: week 02 task 3C(Grub)
 <img width="960" height="600" alt="OpenWRT" src="https://github.com/user-attachments/assets/12d4d935-8c44-4f1a-aa0b-7f202625db96" />
 
 Fig 7: week 02 task 4 OpenWRT
+
+<img width="929" height="681" alt="Screenshot 2026-12-04 020703 png" src="https://github.com/user-attachments/assets/2212505d-57d7-4b3e-b36c-0d4375f016ab" />
+
+Fig 8: week 03 task 2 My Address
