@@ -28,6 +28,8 @@ Disk Sizes: DeviceID: C, Size: 474910552064, Freespace: 356698951680
             DeviceID: E, Size: 210940981248, Freespace: 210836643840
 
 <img width="960" height="600" alt="week2-task2 png" src="https://github.com/user-attachments/assets/e46b7892-d932-4a6e-a8f9-427df72a6640" />
-Fig 2: Computer Information            
+Fig 2: Computer Information    
+
+# Task 3. Deploy Linux Web Server in VirtualBox 
 
             
