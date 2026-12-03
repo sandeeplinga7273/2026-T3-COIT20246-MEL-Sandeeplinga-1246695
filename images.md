@@ -29,3 +29,23 @@ Fig 7: week 02 task 4 OpenWRT
 <img width="929" height="681" alt="Screenshot 2026-12-04 020703 png" src="https://github.com/user-attachments/assets/2212505d-57d7-4b3e-b36c-0d4375f016ab" />
 
 Fig 8: week 03 task 2 My Address
+
+<img width="960" height="564" alt="Screenshot 2026-12-04 020747" src="https://github.com/user-attachments/assets/95d8e673-fc7c-40d1-ab14-c8f99980d35b" />
+
+Fig 9: week 03 task 2 My Address
+
+<img width="277" height="128" alt="Screenshot 2026-12-04 021504" src="https://github.com/user-attachments/assets/7cd4e8b0-25d2-4b4c-8518-3fa79515d92b" />
+
+Fig 10: week 03 task 3 Delay Values
+
+<img width="960" height="600" alt="Screenshot 2026-12-04 030724" src="https://github.com/user-attachments/assets/2144262b-00f8-4ce3-b2c2-3ae2a4d2ad11" />
+
+Fig 11: week 03 task 8 My Internet Connection
+
+<img width="425" height="263" alt="morning speed test" src="https://github.com/user-attachments/assets/e2322a98-edd5-4d62-822c-2d17e15e91af" />
+
+Fig 12: week 03 task 8 Morning Speed Test
+
+<img width="389" height="227" alt="Evening Speed Test" src="https://github.com/user-attachments/assets/cfbc88bd-2a1f-477e-9589-b8844bdc7559" />
+
+Fig 13: week 03 task 8 Evening Speed Test
