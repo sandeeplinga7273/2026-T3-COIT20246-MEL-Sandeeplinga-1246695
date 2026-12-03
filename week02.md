@@ -50,6 +50,23 @@ Fig 4: Linux Karnel
 
 Fig 5: Grub
 
+Promt: Give short note discription on VirtualBox and OpenWRT.
+
+AI Generated Discription:
+
+VirtualBox is a virtualisation program that allows users to run multiple operating systems on one physical computer. It creates virtual computers called virtual machines, which have virtual hardware such as processors, memory, storage and network adapters. This allows students and IT professionals to experiment with different operating systems without needing separate physical computers. OpenWRT is a Linux-based operating system designed mainly for routers and networking devices. It provides features such as network management, firewall configuration, wireless networking and routing. It is open-source software, meaning users can access, modify and customise its source code.
+
+
+# Task 4. Browse to OpenWRT Websites
+
+<img width="960" height="600" alt="OpenWRT" src="https://github.com/user-attachments/assets/de2a013c-b2e6-4626-91d1-67adf5e9b360" />
+
+Fig 6: OpenWRT
+
+
+
+
+
 
 
 
